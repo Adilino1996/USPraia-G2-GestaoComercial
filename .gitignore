@@ -1,0 +1,53 @@
+# ===== Credenciais e configuração local (NUNCA enviar para o Git) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+credenciais*
+config.local.*
+.streamlit/secrets.toml
+
+# ===== Ficheiros binários de backup e de dados do SGBD =====
+# Para entregar um backup pequeno da BD de teste, adicionar explicitamente:
+#   git add -f backups/<ficheiro>
+*.bak
+*.trn
+*.dump
+*.backup
+*.mdf
+*.ndf
+*.ldf
+*.ibd
+backups/**/*
+!backups/README.md
+!backups/.gitkeep
+
+# ===== Logs completos (guardar apenas excertos .txt relevantes) =====
+*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ===== Node / PHP (caso seja usado) =====
+node_modules/
+vendor/
+
+# ===== IDE e sistema operativo =====
+.vscode/
+.idea/
+*.suo
+*.user
+.vs/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
